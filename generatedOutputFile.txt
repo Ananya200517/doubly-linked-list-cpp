@@ -1,0 +1,158 @@
+
+Processing commands:
+
+
+Processing testCase1
+
+Calling isEmpty().
+isEmpty returned: 1
+Calling insertAtHead(50).
+Successfully inserted at head: 50
+Calling insertAtHead(40).
+Successfully inserted at head: 40
+Calling insertAtHead(30).
+Successfully inserted at head: 30
+Calling insertAtTail(60).
+Successfully inserted at tail: 60
+Calling insertAtTail(70).
+Successfully inserted at tail: 70
+Calling insertAtTail(80).
+Successfully inserted at tail: 80
+Calling insertAtTail(90).
+Successfully inserted at tail: 90
+Calling insertAtHead(20).
+Successfully inserted at head: 20
+Calling insertAtHead(10).
+Successfully inserted at head: 10
+Calling insertAtTail(100).
+Successfully inserted at tail: 100
+Calling isEmpty().
+isEmpty returned: 0
+
+Successfully processed: testCase1
+
+Processing testCase2
+
+Calling isEmpty().
+isEmpty returned: 1
+Calling insertAtHead(30).
+Successfully inserted at head: 30
+Calling remove(30)
+Successfully removed: 30
+Calling insertAtTail(40).
+Successfully inserted at tail: 40
+Calling insertAtHead(50).
+Successfully inserted at head: 50
+Calling insertAtTail(70).
+Successfully inserted at tail: 70
+Calling insertAtHead(80).
+Successfully inserted at head: 80
+Calling insertAtHead(1000).
+Successfully inserted at head: 1000
+Calling remove(70)
+Successfully removed: 70
+Calling isEmpty().
+isEmpty returned: 0
+
+Successfully processed: testCase2
+
+Processing testCase3
+
+Calling isEmpty().
+isEmpty returned: 1
+Calling insertAtHead(80).
+Successfully inserted at head: 80
+Calling remove(30)
+Successfully removed: 30
+Calling insertAtTail(40).
+Successfully inserted at tail: 40
+Calling insertAtHead(50).
+Successfully inserted at head: 50
+Calling removeHeaderNode()
+Successfully called removeHeaderNode.
+Calling insertAtTail(70).
+Successfully inserted at tail: 70
+Calling insertAtHead(180).
+Successfully inserted at head: 180
+Calling insertAtHead(1000).
+Successfully inserted at head: 1000
+Calling removeTailNode()
+Successfully called removeHeaderNode.
+Calling remove(50)
+Successfully removed: 50
+Calling isEmpty().
+isEmpty returned: 0
+
+Successfully processed: testCase3
+
+Processing testCase4
+
+Calling isEmpty().
+isEmpty returned: 1
+Calling insertAtHead(10).
+Successfully inserted at head: 10
+Calling moveNodeToTail(10)
+Successfully moved node to tail: 10
+Calling insertAtTail(40).
+Successfully inserted at tail: 40
+Calling insertAtHead(50).
+Successfully inserted at head: 50
+Calling moveNodeToTail(50)
+Successfully moved node to tail: 50
+Calling insertAtTail(70).
+Successfully inserted at tail: 70
+Calling moveNodeToHead(70)
+Successfully moved node to head: 70
+Calling insertAtHead(180).
+Successfully inserted at head: 180
+Calling insertAtHead(1000).
+Successfully inserted at head: 1000
+Calling removeTailNode()
+Successfully called removeHeaderNode.
+Calling remove(180)
+Successfully removed: 180
+Calling insertAtHead(100).
+Successfully inserted at head: 100
+Calling insertAtHead(10000).
+Successfully inserted at head: 10000
+Calling removeHeaderNode()
+Successfully called removeHeaderNode.
+Calling isEmpty().
+isEmpty returned: 0
+
+Successfully processed: testCase4
+
+Processing testCase5
+
+Calling isEmpty().
+isEmpty returned: 1
+Calling insertAtHead(10).
+Successfully inserted at head: 10
+Calling insertAtTail(10000).
+Successfully inserted at tail: 10000
+Calling moveNodeToTail(50)
+Successfully moved node to tail: 50
+Calling insertAtHead(1000).
+Successfully inserted at head: 1000
+Calling insertAtTail(50).
+Successfully inserted at tail: 50
+Calling insertAtTail(70).
+Successfully inserted at tail: 70
+Calling removeHeaderNode()
+Successfully called removeHeaderNode.
+Calling removeTailNode()
+Successfully called removeHeaderNode.
+Calling insertAtHead(80).
+Successfully inserted at head: 80
+Calling moveNodeToTail(50)
+Successfully moved node to tail: 50
+Calling moveNodeToHead(44)
+Successfully moved node to head: 44
+Calling remove(90)
+Successfully removed: 90
+Calling insertAtHead(88).
+Successfully inserted at head: 88
+Calling isEmpty().
+isEmpty returned: 0
+
+Successfully processed: testCase5
